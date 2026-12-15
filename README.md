@@ -5,6 +5,10 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 
+> **Status / Successor (EN):** `acoplum/fatuus` remains stable and frozen for PT-BR editorial scoring. Its deterministic Layer 0 engine evolved into **[SlopVet](https://github.com/acoplum/slopvet)** — an EN-first deterministic (<1s, zero-LLM) CLI, GitHub Action (SARIF), pre-commit hook, and MCP server for catching AI PR slop and stamping verifiable test-proof receipts (`uvx slopvet`, Apache-2.0).
+>
+> **Status / Sucessor (PT-BR):** o `acoplum/fatuus` permanece estável e congelado para pontuação editorial em PT-BR. Seu motor determinístico da Camada 0 evoluiu para o **[SlopVet](https://github.com/acoplum/slopvet)** — CLI determinística (<1s, sem LLM), GitHub Action (SARIF), hook `pre-commit` e servidor MCP (EN-first) para detectar *AI PR slop* e selar recibos verificáveis de prova de testes (`uvx slopvet`, Apache-2.0).
+
 O **Fatuus** (*do latim fatum / fatuus* — "o que foi proferido", "ilusório") é um kit de código aberto para identificar vícios de linguagem sintética (*slop*), remover marcas d'água estatísticas e recompor o ritmo orgânico (*burstiness*) de textos gerados por inteligência artificial.
 
 ## Arquitetura em Três Camadas
